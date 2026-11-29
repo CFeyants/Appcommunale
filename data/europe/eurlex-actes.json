@@ -13,7 +13,7 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-11-28T11:52:41.584Z",
+  "collecteLe": "2026-11-29T12:01:47.741Z",
   "depuis": "2026-01-01",
   "actes": [
     {
@@ -57,6 +57,14 @@
       "nature": "directive"
     },
     {
+      "celex": "32026R2635",
+      "date": "2026-11-23",
+      "titre": "Règlement d’exécution (UE) 2026/2635 de la Commission du 23 novembre 2026 modifiant les annexes I et II du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2635/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2635",
+      "nature": "reglement"
+    },
+    {
       "celex": "32026R2616",
       "date": "2026-11-23",
       "titre": "Règlement d’exécution (UE) 2026/2616 du Conseil du 23 novembre 2026 mettant en œuvre le règlement (CE) n° 2580/2001 concernant l’adoption de mesures restrictives spécifiques à l’encontre de certaines personnes et entités dans le cadre de la lutte contre le terrorisme",
@@ -70,14 +78,6 @@
       "titre": "Règlement d’exécution (UE) 2026/2614 de la Commission du 23 novembre 2026 instituant des mesures de sauvegarde provisoires en ce qui concerne les importations de certains nouveaux véhicules hybrides destinés au transport de personnes",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2614/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2614",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2635",
-      "date": "2026-11-23",
-      "titre": "Règlement d’exécution (UE) 2026/2635 de la Commission du 23 novembre 2026 modifiant les annexes I et II du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2635/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2635",
       "nature": "reglement"
     },
     {
