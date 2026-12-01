@@ -13,9 +13,65 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-11-30T13:47:35.722Z",
+  "collecteLe": "2026-12-01T21:13:11.742Z",
   "depuis": "2026-01-01",
   "actes": [
+    {
+      "celex": "32026R2658",
+      "date": "2026-11-30",
+      "titre": "Règlement d’exécution (UE) 2026/2658 de la Commission du 30 novembre 2026 modifiant les annexes V et XIV du règlement d’exécution (UE) 2021/404 en ce qui concerne les mentions relatives au Canada, aux États-Unis et au Royaume-Uni dans les listes des pays tiers et territoires ou des zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’envois de volailles, de produits germinaux de volailles et de viandes fraîches de volailles et de gibier à plumes est autorisée",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2658/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2658",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2629",
+      "date": "2026-11-30",
+      "titre": "Règlement d’exécution (UE) 2026/2629 de la Commission du 30 novembre 2026 modifiant les annexes I et XVIII du règlement d’exécution (UE) 2021/404 en ce qui concerne l’inscription de Ceuta et Melilla sur la liste des pays tiers et territoires, ou des zones de pays tiers ou territoire, en provenance desquels l’entrée dans l’Union d’envois de certains produits laitiers est autorisée",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2629/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2629",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2625",
+      "date": "2026-11-30",
+      "titre": "Règlement d’exécution (UE) 2026/2625 de la Commission du 30 novembre 2026 portant modalités d’application de la directive 2009/138/CE du Parlement européen et du Conseil en ce qui concerne les informations techniques devant servir au calcul des provisions techniques et des fonds propres de base aux fins des déclarations ayant une date de référence comprise entre le 30 septembre 2026 et le 30 décembre 2026",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2625/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2625",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2634",
+      "date": "2026-11-30",
+      "titre": "Règlement d’exécution (UE) 2026/2634 de la Commission du 30 novembre 2026 modifiant le règlement d’exécution (UE) 2022/1646 en ce qui concerne le calcul des fréquences minimales d’échantillonnage",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2634/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2634",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026L2653",
+      "date": "2026-11-30",
+      "titre": "Directive (UE) 2026/2653 du Conseil du 30 novembre 2026 modifiant la directive 2006/112/CE en ce qui concerne la prolongation de la période d’application du mécanisme d’autoliquidation facultatif aux livraisons de certains biens et prestations de certains services présentant un risque de fraude et du mécanisme de réaction rapide contre la fraude à la TVA",
+      "urlEli": "http://data.europa.eu/eli/dir/2026/2653/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2653",
+      "nature": "directive"
+    },
+    {
+      "celex": "32026R2652",
+      "date": "2026-11-25",
+      "titre": "Règlement d’exécution (UE) 2026/2652 de la Commission du 25 novembre 2026 modifiant le règlement d’exécution (UE) 2024/2424 en ce qui concerne des modifications administratives de l’autorisation de l’Union pour le produit biocide unique SANICALCO S",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2652/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2652",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2651",
+      "date": "2026-11-25",
+      "titre": "Règlement d’exécution (UE) 2026/2651 de la Commission du 25 novembre 2026 portant modalités d’application du règlement (UE) 2024/1938 du Parlement européen et du Conseil en ce qui concerne les informations à fournir dans une demande d’autorisation en tant qu’établissement important des substances d’origine humaine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2651/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2651",
+      "nature": "reglement"
+    },
     {
       "celex": "32026R2593",
       "date": "2026-11-25",
@@ -278,62 +334,6 @@
       "titre": "Règlement d’exécution (UE) 2026/2503 de la Commission du 12 novembre 2026 modifiant les annexes XIV et XV du règlement d’exécution (UE) 2021/404 en ce qui concerne les mentions relatives au Japon dans les listes des pays tiers en provenance desquels l’entrée dans l’Union d’envois de viandes fraîches de volailles et de produits à base de viande de volailles est autorisée",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2503/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2503",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2501",
-      "date": "2026-11-12",
-      "titre": "Règlement (UE) 2026/2501 de la Commission du 12 novembre 2026 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), en ce qui concerne le plomb dans certains articles de pêche",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2501/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2501",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2511",
-      "date": "2026-11-12",
-      "titre": "Règlement d’exécution (UE) 2026/2511 de la Commission du 12 novembre 2026 octroyant une autorisation de l’Union pour la famille de produits biocides dénommée Hydrogen Peroxide based family – CID Lines NV conformément au règlement (UE) no 528/2012 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2511/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2511",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2517",
-      "date": "2026-11-12",
-      "titre": "Règlement d’exécution (UE) 2026/2517 de la Commission du 12 novembre 2026 relatif au non-renouvellement de l’approbation de la substance active buprofézine conformément au règlement (CE) no 1107/2009 du Parlement européen et du Conseil, et modifiant le règlement d’exécution (UE) no 540/2011 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2517/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2517",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2509",
-      "date": "2026-11-12",
-      "titre": "Règlement d’exécution (UE) 2026/2509 de la Commission du 12 novembre 2026 accordant une protection dans l’Union à l’indication géographique اللبان العُماني (encens d’Oman) enregistrée au registre international des appellations d’origine et indications géographiques de l’acte de Genève",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2509/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2509",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2502",
-      "date": "2026-11-12",
-      "titre": "Règlement d’exécution (UE) 2026/2502 de la Commission du 12 novembre 2026 annulant l’autorisation de l’Union pour le produit biocide unique dénommé Superficid express WIPES conformément au règlement (UE) no 528/2012 du Parlement européen et du Conseil et abrogeant le règlement d’exécution (UE) 2023/1105 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2502/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2502",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2506",
-      "date": "2026-11-12",
-      "titre": "Règlement d’exécution (UE) 2026/2506 de la Commission du 12 novembre 2026 annulant l’autorisation de l’Union pour le produit biocide unique dénommé Superficid express conformément au règlement (UE) no 528/2012 du Parlement européen et du Conseil et abrogeant le règlement d’exécution (UE) 2023/1133 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2506/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2506",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2512",
-      "date": "2026-11-10",
-      "titre": "Règlement d’exécution (UE) 2026/2512 de la Commission du 10 novembre 2026 instituant un droit antidumping provisoire sur les importations de certains esters acryliques originaires de la République populaire de Chine, du Royaume d’Arabie saoudite, de la République d’Afrique du Sud et des États-Unis d’Amérique",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2512/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2512",
       "nature": "reglement"
     }
   ]
