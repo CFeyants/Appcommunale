@@ -13,7 +13,7 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-03T02:25:48.568Z",
+  "collecteLe": "2026-12-04T04:24:24.663Z",
   "depuis": "2026-01-01",
   "actes": [
     {
@@ -135,6 +135,22 @@
       "urlEli": "http://data.europa.eu/eli/reg/2026/2632/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2632",
       "nature": "reglement"
+    },
+    {
+      "celex": "32026R2648",
+      "date": "2026-11-25",
+      "titre": "Règlement (UE) 2026/2648 du Parlement européen et du Conseil du 25 novembre 2026 établissant des procédures de l’Union pour l’autorisation et la surveillance des médicaments à usage humain et établissant des règles régissant l’Agence européenne des médicaments, modifiant les règlements (CE) n° 1394/2007 et (UE) n° 536/2014 et abrogeant les règlements (CE) n° 141/2000, (CE) n° 726/2004 et (CE) n° 1901/2006 (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2648/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2648",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026L2649",
+      "date": "2026-11-25",
+      "titre": "Directive (UE) 2026/2649 du Parlement européen et du Conseil du 25 novembre 2026 instituant le code de l’Union relatif aux médicaments à usage humain et abrogeant les directives 2001/83/CE et 2009/35/CE (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/dir/2026/2649/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2649",
+      "nature": "directive"
     },
     {
       "celex": "32026L2610",
@@ -318,22 +334,6 @@
       "titre": "Règlement (UE) 2026/2530 de la Commission du 16 novembre 2026 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), en ce qui concerne le plomb dans la grenaille",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2530/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2530",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2527",
-      "date": "2026-11-16",
-      "titre": "Règlement (UE) 2026/2527 de la Commission du 16 novembre 2026 modifiant les annexes IV, VI et VIII du règlement (UE) no 142/2011 en ce qui concerne la liste des États membres autorisés à utiliser certains sous-produits animaux pour l’alimentation de certaines espèces d’oiseaux nécrophages, ainsi que l’élimination, l’utilisation et le marquage de certains carburants renouvelables",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2527/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2527",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2526",
-      "date": "2026-11-13",
-      "titre": "Règlement d’exécution (UE) 2026/2526 de la Commission du 13 novembre 2026 annulant l’autorisation de l’Union pour le produit biocide unique dénommé Manorapid express GEL conformément au règlement (UE) no 528/2012 du Parlement européen et du Conseil et abrogeant le règlement d’exécution (UE) 2023/1106 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2526/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2526",
       "nature": "reglement"
     }
   ]
