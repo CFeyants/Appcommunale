@@ -13,7 +13,7 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-05T12:02:38.537Z",
+  "collecteLe": "2026-12-06T12:00:35.937Z",
   "depuis": "2026-01-01",
   "actes": [
     {
@@ -97,22 +97,6 @@
       "nature": "reglement"
     },
     {
-      "celex": "32026R2648",
-      "date": "2026-11-25",
-      "titre": "Règlement (UE) 2026/2648 du Parlement européen et du Conseil du 25 novembre 2026 établissant des procédures de l’Union pour l’autorisation et la surveillance des médicaments à usage humain et établissant des règles régissant l’Agence européenne des médicaments, modifiant les règlements (CE) n° 1394/2007 et (UE) n° 536/2014 et abrogeant les règlements (CE) n° 141/2000, (CE) n° 726/2004 et (CE) n° 1901/2006 (Texte présentant de l'intérêt pour l'EEE)",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2648/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2648",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026L2649",
-      "date": "2026-11-25",
-      "titre": "Directive (UE) 2026/2649 du Parlement européen et du Conseil du 25 novembre 2026 instituant le code de l’Union relatif aux médicaments à usage humain et abrogeant les directives 2001/83/CE et 2009/35/CE (Texte présentant de l'intérêt pour l'EEE)",
-      "urlEli": "http://data.europa.eu/eli/dir/2026/2649/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2649",
-      "nature": "directive"
-    },
-    {
       "celex": "32026R2593",
       "date": "2026-11-25",
       "titre": "Règlement (UE) 2026/2593 de la Commission du 25 novembre 2026 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne la créosote et les substances apparentées",
@@ -145,12 +129,36 @@
       "nature": "reglement"
     },
     {
+      "celex": "32026R2648",
+      "date": "2026-11-25",
+      "titre": "Règlement (UE) 2026/2648 du Parlement européen et du Conseil du 25 novembre 2026 établissant des procédures de l’Union pour l’autorisation et la surveillance des médicaments à usage humain et établissant des règles régissant l’Agence européenne des médicaments, modifiant les règlements (CE) n° 1394/2007 et (UE) n° 536/2014 et abrogeant les règlements (CE) n° 141/2000, (CE) n° 726/2004 et (CE) n° 1901/2006 (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2648/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2648",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026L2649",
+      "date": "2026-11-25",
+      "titre": "Directive (UE) 2026/2649 du Parlement européen et du Conseil du 25 novembre 2026 instituant le code de l’Union relatif aux médicaments à usage humain et abrogeant les directives 2001/83/CE et 2009/35/CE (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/dir/2026/2649/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2649",
+      "nature": "directive"
+    },
+    {
       "celex": "32026L2610",
       "date": "2026-11-25",
       "titre": "Directive (UE) 2026/2610 du Parlement européen et du Conseil du 25 novembre 2026 modifiant la directive 1999/62/CE en ce qui concerne la variation des redevances pour les véhicules utilitaires lourds en fonction de leurs émissions de CO2 et en vue de clarifier et simplifier certaines dispositions (Texte présentant de l'intérêt pour l'EEE)",
       "urlEli": "http://data.europa.eu/eli/dir/2026/2610/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2610",
       "nature": "directive"
+    },
+    {
+      "celex": "32026R2635",
+      "date": "2026-11-23",
+      "titre": "Règlement d’exécution (UE) 2026/2635 de la Commission du 23 novembre 2026 modifiant les annexes I et II du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2635/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2635",
+      "nature": "reglement"
     },
     {
       "celex": "32026R2640",
@@ -185,11 +193,11 @@
       "nature": "reglement"
     },
     {
-      "celex": "32026R2635",
-      "date": "2026-11-23",
-      "titre": "Règlement d’exécution (UE) 2026/2635 de la Commission du 23 novembre 2026 modifiant les annexes I et II du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2635/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2635",
+      "celex": "32026R2628",
+      "date": "2026-11-22",
+      "titre": "Règlement d’exécution (UE) 2026/2628 de la Commission du 22 novembre 2026 relatif à l’approbation d’une modification du cahier des charges de la spécialité traditionnelle garantie Rögös túró",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2628/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2628",
       "nature": "reglement"
     },
     {
@@ -206,14 +214,6 @@
       "titre": "Règlement d’exécution (UE) 2026/2630 de la Commission du 22 novembre 2026 concernant l’enregistrement de l’indication géographique Salam Poiana Mărului (IGP) dans le registre de l’Union des indications géographiques conformément au règlement (UE) 2024/1143 du Parlement européen et du Conseil",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2630/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2630",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2628",
-      "date": "2026-11-22",
-      "titre": "Règlement d’exécution (UE) 2026/2628 de la Commission du 22 novembre 2026 relatif à l’approbation d’une modification du cahier des charges de la spécialité traditionnelle garantie Rögös túró",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2628/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2628",
       "nature": "reglement"
     },
     {
