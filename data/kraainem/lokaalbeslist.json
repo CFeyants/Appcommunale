@@ -8,14 +8,14 @@
   "codeNis": "23099",
   "fenetre": {
     "depuis": "2024-09-24",
-    "jusqua": "2026-12-08"
+    "jusqua": "2026-12-09"
   },
   "derniereFenetreCollectee": {
-    "depuis": "2026-10-09",
-    "le": "2026-12-08T14:31:07.769Z"
+    "depuis": "2026-10-10",
+    "le": "2026-12-09T16:50:24.559Z"
   },
   "totalSeancesSource": 0,
-  "collecteLe": "2026-12-08T14:31:07.769Z",
+  "collecteLe": "2026-12-09T16:50:24.559Z",
   "statistiques": {
     "seances": 420,
     "points": 3413,
