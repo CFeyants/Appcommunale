@@ -13,24 +13,28 @@
       "Les intitulés sont en néerlandais, y compris pour une commune à facilités.",
       "Aucun vote nominatif n’est publié pour Kraainem sur la période observée."
     ],
-    "derniereCollecteReussie": "2026-12-11T19:40:17.251Z",
-    "derniereTentative": "2026-12-11T19:40:17.251Z",
+    "derniereCollecteReussie": "2026-12-12T18:19:34.277Z",
+    "derniereTentative": "2026-12-12T18:19:34.277Z",
     "nombreItems": 3413,
     "etat": "ok"
   },
   {
     "connecteur": "osm-overpass",
-    "libelle": "Établissements — OpenStreetMap",
-    "organisme": "OpenStreetMap",
-    "licence": "ODbL 1.0",
+    "libelle": "Établissements ouverts au public — OpenStreetMap",
+    "organisme": "OpenStreetMap — contributeurs",
+    "licence": "ODbL 1.0 (attribution obligatoire)",
     "endpoint": "https://overpass-api.de/api/interpreter",
     "cadence": "Hebdomadaire",
-    "limitesConnues": [],
-    "derniereCollecteReussie": null,
-    "derniereTentative": "2026-12-11T19:40:28.636Z",
-    "nombreItems": 0,
-    "etat": "panne",
-    "raison": "TypeError: fetch failed"
+    "limitesConnues": [
+      "Base contributive : la couverture est incomplète et inégale selon les quartiers.",
+      "Aucune source publique n’existe pour la liste des commerçants d’une commune belge : ni registre communal ouvert, ni filtre « ouvert au public » dans la Banque-Carrefour des Entreprises.",
+      "Une minorité de fiches porte une adresse complète ; le reste n’a que des coordonnées géographiques.",
+      "Rien ne garantit qu’un établissement fermé ait été retiré de la base."
+    ],
+    "derniereCollecteReussie": "2026-12-12T18:20:35.664Z",
+    "derniereTentative": "2026-12-12T18:20:35.664Z",
+    "nombreItems": 178,
+    "etat": "ok"
   },
   {
     "connecteur": "fluvius",
@@ -45,8 +49,8 @@
       "Les identifiants de jeux de données Fluvius changent sans préavis : deux identifiants cités dans la version 1 du projet avaient déjà disparu.",
       "Aucune ventilation par ménage : la donnée est agrégée à la commune."
     ],
-    "derniereCollecteReussie": "2026-12-11T19:40:30.771Z",
-    "derniereTentative": "2026-12-11T19:40:30.771Z",
+    "derniereCollecteReussie": "2026-12-12T18:20:37.855Z",
+    "derniereTentative": "2026-12-12T18:20:37.855Z",
     "nombreItems": 405,
     "etat": "ok"
   },
@@ -62,8 +66,8 @@
       "La station la plus proche est une station trafic : sa valeur décrit un carrefour, pas une commune résidentielle.",
       "Les grilles modélisées à 4 × 4 km existent mais ne sont pas exposées en API : elles ne sont disponibles que par FTP."
     ],
-    "derniereCollecteReussie": "2026-12-11T19:40:31.799Z",
-    "derniereTentative": "2026-12-11T19:40:31.799Z",
+    "derniereCollecteReussie": "2026-12-12T18:20:38.779Z",
+    "derniereTentative": "2026-12-12T18:20:38.779Z",
     "nombreItems": 8,
     "etat": "ok"
   },
@@ -80,8 +84,8 @@
       "Les rectificatifs sont écartés à l’ingestion ; ils sont nombreux et ne changent rien pour un habitant.",
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ],
-    "derniereCollecteReussie": "2026-12-11T19:40:49.692Z",
-    "derniereTentative": "2026-12-11T19:40:49.692Z",
+    "derniereCollecteReussie": "2026-12-12T18:20:44.113Z",
+    "derniereTentative": "2026-12-12T18:20:44.113Z",
     "nombreItems": 40,
     "etat": "ok"
   },
@@ -98,8 +102,8 @@
       "La classification CFAP n’est pas la nomenclature BBC utilisée par les communes flamandes : les deux ne se recouvrent pas ligne à ligne.",
       "Aucune distinction entre budget voté et budget exécuté : Eurostat publie l’exécuté."
     ],
-    "derniereCollecteReussie": "2026-12-11T19:40:24.259Z",
-    "derniereTentative": "2026-12-11T19:40:24.259Z",
+    "derniereCollecteReussie": "2026-12-12T18:19:40.974Z",
+    "derniereTentative": "2026-12-12T18:19:40.974Z",
     "nombreItems": 4,
     "etat": "ok"
   }
