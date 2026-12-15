@@ -13,7 +13,7 @@
       "Aucune ventilation par ménage : la donnée est agrégée à la commune."
     ]
   },
-  "collecteLe": "2026-12-14T19:24:29.662Z",
+  "collecteLe": "2026-12-15T23:14:06.464Z",
   "commune": "KRAAINEM",
   "fenetre": {
     "du": "2025-10",
@@ -40,14 +40,14 @@
     },
     {
       "mois": "2023-01",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 55718.86,
+      "secteur": "Gas",
+      "prelevementKwh": 5493234.99,
       "injectionKwh": null
     },
     {
       "mois": "2023-01",
-      "secteur": "Gas",
-      "prelevementKwh": 5493234.99,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 55718.86,
       "injectionKwh": null
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "mois": "2023-02",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 50596.09,
+      "secteur": "Gas",
+      "prelevementKwh": 679049.93,
       "injectionKwh": null
     },
     {
@@ -112,8 +112,8 @@
     },
     {
       "mois": "2023-02",
-      "secteur": "Gas",
-      "prelevementKwh": 679049.93,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 50596.09,
       "injectionKwh": null
     },
     {
@@ -148,6 +148,12 @@
     },
     {
       "mois": "2023-03",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 54140.63,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2023-03",
       "secteur": "Gas",
       "prelevementKwh": 611382.8,
       "injectionKwh": null
@@ -155,20 +161,14 @@
     {
       "mois": "2023-03",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 54140.63,
-      "injectionKwh": null
+      "prelevementKwh": 1407380.45,
+      "injectionKwh": 37783.65
     },
     {
       "mois": "2023-03",
       "secteur": "Elektriciteit",
       "prelevementKwh": 32195.85,
       "injectionKwh": null
-    },
-    {
-      "mois": "2023-03",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 1407380.45,
-      "injectionKwh": 37783.65
     },
     {
       "mois": "2023-03",
@@ -202,14 +202,14 @@
     },
     {
       "mois": "2023-04",
-      "secteur": "Gas",
-      "prelevementKwh": 414297.22,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 31072.26,
       "injectionKwh": null
     },
     {
       "mois": "2023-04",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 31072.26,
+      "secteur": "Gas",
+      "prelevementKwh": 414297.22,
       "injectionKwh": null
     },
     {
@@ -305,6 +305,12 @@
     {
       "mois": "2023-06",
       "secteur": "Elektriciteit",
+      "prelevementKwh": 1006389.87,
+      "injectionKwh": 114048.91
+    },
+    {
+      "mois": "2023-06",
+      "secteur": "Elektriciteit",
       "prelevementKwh": 29398.71,
       "injectionKwh": null
     },
@@ -313,12 +319,6 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 58820.9,
       "injectionKwh": null
-    },
-    {
-      "mois": "2023-06",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 1006389.87,
-      "injectionKwh": 114048.91
     },
     {
       "mois": "2023-06",
@@ -473,6 +473,12 @@
     {
       "mois": "2023-09",
       "secteur": "Gas",
+      "prelevementKwh": 71550.96,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2023-09",
+      "secteur": "Gas",
       "prelevementKwh": 519947.25,
       "injectionKwh": null
     },
@@ -480,12 +486,6 @@
       "mois": "2023-09",
       "secteur": "Gas",
       "prelevementKwh": 1138627.09,
-      "injectionKwh": null
-    },
-    {
-      "mois": "2023-09",
-      "secteur": "Gas",
-      "prelevementKwh": 71550.96,
       "injectionKwh": null
     },
     {
@@ -520,6 +520,12 @@
     },
     {
       "mois": "2023-10",
+      "secteur": "Gas",
+      "prelevementKwh": 258615.28,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2023-10",
       "secteur": "Elektriciteit",
       "prelevementKwh": 361210.76,
       "injectionKwh": 461.56
@@ -535,12 +541,6 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 136337.1,
       "injectionKwh": 689.6
-    },
-    {
-      "mois": "2023-10",
-      "secteur": "Gas",
-      "prelevementKwh": 258615.28,
-      "injectionKwh": null
     },
     {
       "mois": "2023-10",
@@ -586,8 +586,8 @@
     },
     {
       "mois": "2023-11",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 57702.18,
+      "secteur": "Gas",
+      "prelevementKwh": 574083.7,
       "injectionKwh": null
     },
     {
@@ -604,8 +604,8 @@
     },
     {
       "mois": "2023-11",
-      "secteur": "Gas",
-      "prelevementKwh": 574083.7,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 57702.18,
       "injectionKwh": null
     },
     {
@@ -730,6 +730,12 @@
     },
     {
       "mois": "2024-02",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 28909.31,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2024-02",
       "secteur": "Gas",
       "prelevementKwh": 7867309.72,
       "injectionKwh": null
@@ -745,12 +751,6 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 137893.33,
       "injectionKwh": 184.72
-    },
-    {
-      "mois": "2024-02",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 28909.31,
-      "injectionKwh": null
     },
     {
       "mois": "2024-02",
@@ -785,7 +785,7 @@
     {
       "mois": "2024-03",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 61307.53,
+      "prelevementKwh": 28445.95,
       "injectionKwh": null
     },
     {
@@ -815,7 +815,7 @@
     {
       "mois": "2024-03",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 28445.95,
+      "prelevementKwh": 61307.53,
       "injectionKwh": null
     },
     {
@@ -904,6 +904,12 @@
     },
     {
       "mois": "2024-05",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 52278.68,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2024-05",
       "secteur": "Gas",
       "prelevementKwh": 147932.53,
       "injectionKwh": null
@@ -911,7 +917,7 @@
     {
       "mois": "2024-05",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 52278.68,
+      "prelevementKwh": 27570.77,
       "injectionKwh": null
     },
     {
@@ -919,12 +925,6 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 282779.92,
       "injectionKwh": 973.34
-    },
-    {
-      "mois": "2024-05",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 27570.77,
-      "injectionKwh": null
     },
     {
       "mois": "2024-05",
@@ -940,6 +940,12 @@
     },
     {
       "mois": "2024-06",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 49360.35,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2024-06",
       "secteur": "Gas",
       "prelevementKwh": 109424.17,
       "injectionKwh": null
@@ -947,7 +953,7 @@
     {
       "mois": "2024-06",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 49360.35,
+      "prelevementKwh": 27608.88,
       "injectionKwh": null
     },
     {
@@ -967,12 +973,6 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 513470.48,
       "injectionKwh": 3617.11
-    },
-    {
-      "mois": "2024-06",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 27608.88,
-      "injectionKwh": null
     },
     {
       "mois": "2024-06",
@@ -1000,8 +1000,8 @@
     },
     {
       "mois": "2024-07",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 55981.16,
+      "secteur": "Gas",
+      "prelevementKwh": 84050.45,
       "injectionKwh": null
     },
     {
@@ -1030,8 +1030,8 @@
     },
     {
       "mois": "2024-07",
-      "secteur": "Gas",
-      "prelevementKwh": 84050.45,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 55981.16,
       "injectionKwh": null
     },
     {
@@ -1060,8 +1060,8 @@
     },
     {
       "mois": "2024-08",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 65069.05,
+      "secteur": "Gas",
+      "prelevementKwh": 69557.27,
       "injectionKwh": null
     },
     {
@@ -1078,8 +1078,8 @@
     },
     {
       "mois": "2024-08",
-      "secteur": "Gas",
-      "prelevementKwh": 69557.27,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 65069.05,
       "injectionKwh": null
     },
     {
@@ -1115,12 +1115,6 @@
     {
       "mois": "2024-09",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 57453.75,
-      "injectionKwh": null
-    },
-    {
-      "mois": "2024-09",
-      "secteur": "Elektriciteit",
       "prelevementKwh": 1372138.9,
       "injectionKwh": 105366.32
     },
@@ -1145,6 +1139,12 @@
     {
       "mois": "2024-09",
       "secteur": "Elektriciteit",
+      "prelevementKwh": 57453.75,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2024-09",
+      "secteur": "Elektriciteit",
       "prelevementKwh": 28419.02,
       "injectionKwh": null
     },
@@ -1159,6 +1159,18 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 485780.74,
       "injectionKwh": 169.67
+    },
+    {
+      "mois": "2024-10",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 29359.41,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2024-10",
+      "secteur": "Gas",
+      "prelevementKwh": 255019.45,
+      "injectionKwh": null
     },
     {
       "mois": "2024-10",
@@ -1182,18 +1194,6 @@
       "mois": "2024-10",
       "secteur": "Gas",
       "prelevementKwh": 4352103.88,
-      "injectionKwh": null
-    },
-    {
-      "mois": "2024-10",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 29359.41,
-      "injectionKwh": null
-    },
-    {
-      "mois": "2024-10",
-      "secteur": "Gas",
-      "prelevementKwh": 255019.45,
       "injectionKwh": null
     },
     {
@@ -1229,7 +1229,7 @@
     {
       "mois": "2024-11",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 57635.46,
+      "prelevementKwh": 31657.21,
       "injectionKwh": null
     },
     {
@@ -1241,7 +1241,7 @@
     {
       "mois": "2024-11",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 31657.21,
+      "prelevementKwh": 57635.46,
       "injectionKwh": null
     },
     {
@@ -1277,18 +1277,6 @@
     {
       "mois": "2024-12",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 314865.57,
-      "injectionKwh": 195.04
-    },
-    {
-      "mois": "2024-12",
-      "secteur": "Gas",
-      "prelevementKwh": 3887837.09,
-      "injectionKwh": null
-    },
-    {
-      "mois": "2024-12",
-      "secteur": "Elektriciteit",
       "prelevementKwh": 35479.51,
       "injectionKwh": null
     },
@@ -1296,6 +1284,18 @@
       "mois": "2024-12",
       "secteur": "Gas",
       "prelevementKwh": 716323.86,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2024-12",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 314865.57,
+      "injectionKwh": 195.04
+    },
+    {
+      "mois": "2024-12",
+      "secteur": "Gas",
+      "prelevementKwh": 3887837.09,
       "injectionKwh": null
     },
     {
@@ -1337,12 +1337,6 @@
     {
       "mois": "2025-01",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 64604.11,
-      "injectionKwh": 8.31
-    },
-    {
-      "mois": "2025-01",
-      "secteur": "Elektriciteit",
       "prelevementKwh": 2028194.48,
       "injectionKwh": 14451.86
     },
@@ -1357,6 +1351,12 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 546990.72,
       "injectionKwh": 0.05
+    },
+    {
+      "mois": "2025-01",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 64604.11,
+      "injectionKwh": 8.31
     },
     {
       "mois": "2025-01",
@@ -1432,9 +1432,9 @@
     },
     {
       "mois": "2025-03",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 55290.44,
-      "injectionKwh": 153.05
+      "secteur": "Gas",
+      "prelevementKwh": 488965.47,
+      "injectionKwh": null
     },
     {
       "mois": "2025-03",
@@ -1450,9 +1450,9 @@
     },
     {
       "mois": "2025-03",
-      "secteur": "Gas",
-      "prelevementKwh": 488965.47,
-      "injectionKwh": null
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 55290.44,
+      "injectionKwh": 153.05
     },
     {
       "mois": "2025-03",
@@ -1487,8 +1487,14 @@
     {
       "mois": "2025-04",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 50678.81,
-      "injectionKwh": 257.53
+      "prelevementKwh": 32487.46,
+      "injectionKwh": null
+    },
+    {
+      "mois": "2025-04",
+      "secteur": "Gas",
+      "prelevementKwh": 195039.43,
+      "injectionKwh": null
     },
     {
       "mois": "2025-04",
@@ -1511,14 +1517,8 @@
     {
       "mois": "2025-04",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 32487.46,
-      "injectionKwh": null
-    },
-    {
-      "mois": "2025-04",
-      "secteur": "Gas",
-      "prelevementKwh": 195039.43,
-      "injectionKwh": null
+      "prelevementKwh": 50678.81,
+      "injectionKwh": 257.53
     },
     {
       "mois": "2025-04",
@@ -1565,8 +1565,8 @@
     {
       "mois": "2025-05",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 46641.78,
-      "injectionKwh": 326.5
+      "prelevementKwh": 31586.02,
+      "injectionKwh": null
     },
     {
       "mois": "2025-05",
@@ -1583,8 +1583,8 @@
     {
       "mois": "2025-05",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 31586.02,
-      "injectionKwh": null
+      "prelevementKwh": 46641.78,
+      "injectionKwh": 326.5
     },
     {
       "mois": "2025-06",
@@ -1720,12 +1720,6 @@
     },
     {
       "mois": "2025-08",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 58422.69,
-      "injectionKwh": 319.98
-    },
-    {
-      "mois": "2025-08",
       "secteur": "Gas",
       "prelevementKwh": 257062.81,
       "injectionKwh": null
@@ -1735,6 +1729,12 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 646008.98,
       "injectionKwh": 2567.07
+    },
+    {
+      "mois": "2025-08",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 58422.69,
+      "injectionKwh": 319.98
     },
     {
       "mois": "2025-08",
@@ -1757,18 +1757,6 @@
     {
       "mois": "2025-09",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 188834.02,
-      "injectionKwh": 3531.05
-    },
-    {
-      "mois": "2025-09",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 531079.25,
-      "injectionKwh": 1066.81
-    },
-    {
-      "mois": "2025-09",
-      "secteur": "Elektriciteit",
       "prelevementKwh": 33395.18,
       "injectionKwh": null
     },
@@ -1777,6 +1765,18 @@
       "secteur": "Gas",
       "prelevementKwh": 115085.18,
       "injectionKwh": null
+    },
+    {
+      "mois": "2025-09",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 188834.02,
+      "injectionKwh": 3531.05
+    },
+    {
+      "mois": "2025-09",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 531079.25,
+      "injectionKwh": 1066.81
     },
     {
       "mois": "2025-09",
@@ -1985,12 +1985,6 @@
     {
       "mois": "2026-01",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 68898.14,
-      "injectionKwh": 55.23
-    },
-    {
-      "mois": "2026-01",
-      "secteur": "Elektriciteit",
       "prelevementKwh": 2130587.82,
       "injectionKwh": 30384.77
     },
@@ -2005,6 +1999,12 @@
       "secteur": "Elektriciteit",
       "prelevementKwh": 156409.19,
       "injectionKwh": 37.58
+    },
+    {
+      "mois": "2026-01",
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 68898.14,
+      "injectionKwh": 55.23
     },
     {
       "mois": "2026-01",
@@ -2093,14 +2093,14 @@
     {
       "mois": "2026-03",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 549038.06,
-      "injectionKwh": 4316.73
+      "prelevementKwh": 32701.97,
+      "injectionKwh": null
     },
     {
       "mois": "2026-03",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 32701.97,
-      "injectionKwh": null
+      "prelevementKwh": 549038.06,
+      "injectionKwh": 4316.73
     },
     {
       "mois": "2026-03",
@@ -2351,8 +2351,8 @@
     {
       "mois": "2026-08",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 94843.97,
-      "injectionKwh": 105.33
+      "prelevementKwh": 31361.97,
+      "injectionKwh": null
     },
     {
       "mois": "2026-08",
@@ -2369,8 +2369,8 @@
     {
       "mois": "2026-08",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 31361.97,
-      "injectionKwh": null
+      "prelevementKwh": 94843.97,
+      "injectionKwh": 105.33
     },
     {
       "mois": "2026-08",
@@ -2411,14 +2411,20 @@
     {
       "mois": "2026-09",
       "secteur": "Elektriciteit",
+      "prelevementKwh": 60528.63,
+      "injectionKwh": 22.49
+    },
+    {
+      "mois": "2026-09",
+      "secteur": "Elektriciteit",
       "prelevementKwh": 32350.56,
       "injectionKwh": null
     },
     {
       "mois": "2026-09",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 60528.63,
-      "injectionKwh": 22.49
+      "secteur": "Gas",
+      "prelevementKwh": 137822.19,
+      "injectionKwh": null
     },
     {
       "mois": "2026-09",
@@ -2430,12 +2436,6 @@
       "mois": "2026-09",
       "secteur": "Gas",
       "prelevementKwh": 1337858.36,
-      "injectionKwh": null
-    },
-    {
-      "mois": "2026-09",
-      "secteur": "Gas",
-      "prelevementKwh": 137822.19,
       "injectionKwh": null
     },
     {
