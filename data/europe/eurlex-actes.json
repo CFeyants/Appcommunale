@@ -13,9 +13,17 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-15T23:14:18.231Z",
+  "collecteLe": "2026-12-16T14:28:23.250Z",
   "depuis": "2026-01-01",
   "actes": [
+    {
+      "celex": "32026R2737",
+      "date": "2026-12-15",
+      "titre": "Règlement d’exécution (UE) 2026/2737 de la Commission du 15 décembre 2026 établissant les modalités d’application de la directive 2008/98/CE du Parlement européen et du Conseil en ce qui concerne les critères permettant de déterminer à partir de quel moment les déchets plastiques cessent d’être des déchets",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2737/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2737",
+      "nature": "reglement"
+    },
     {
       "celex": "32026R2748",
       "date": "2026-12-14",
@@ -134,6 +142,30 @@
       "titre": "Règlement (PESC) 2026/2796 du Conseil du 14 décembre 2026 concernant des mesures restrictives en vue de lutter contre les menaces graves que constituent certaines actions ou politiques organisées ayant leur origine à l’extérieur de l’Union européenne",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2796/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2796",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026L2727",
+      "date": "2026-12-14",
+      "titre": "Directive (UE) 2026/2727 du Conseil du 14 décembre 2026 modifiant la directive (UE) 2015/637 établissant les mesures de coordination et de coopération nécessaires pour faciliter la protection consulaire des citoyens de l’Union non représentés dans des pays tiers et la directive (UE) 2019/997 établissant un titre de voyage provisoire de l’Union européenne",
+      "urlEli": "http://data.europa.eu/eli/dir/2026/2727/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2727",
+      "nature": "directive"
+    },
+    {
+      "celex": "32026R2769",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2769 de la Commission du 14 décembre 2026 instituant un droit antidumping définitif sur les importations de certains alcools polyvinyliques originaires de la République populaire de Chine à l’issue d’un réexamen au titre de l’expiration des mesures conformément à l’article 11, paragraphe 2, du règlement (UE) 2016/1036 du Parlement européen et du Conseil",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2769/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2769",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2780",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2780 de la Commission du 14 décembre 2026 fixant les spécifications techniques et autres exigences applicables au système informatique décentralisé, telles qu’indiquées à l’article 25 du règlement (UE) 2024/3011 du Parlement européen et du Conseil",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2780/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2780",
       "nature": "reglement"
     },
     {
@@ -265,75 +297,43 @@
       "nature": "reglement"
     },
     {
-      "celex": "32026L2671",
-      "date": "2026-12-07",
-      "titre": "Directive d’exécution (UE) 2026/2671 de la Commission du 7 décembre 2026 modifiant les directives 2003/90/CE et 2003/91/CE en ce qui concerne les protocoles d’examen des variétés de chanvre, de fève de soja, de tournesol, d’agrostide, de festulolium, de chou-fleur, de brocoli, de chou de Bruxelles, de chou frisé, de chou, de piment et de poivron, de laitue et de tomate",
-      "urlEli": "http://data.europa.eu/eli/dir/2026/2671/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2671",
-      "nature": "directive"
-    },
-    {
-      "celex": "32026R2694",
-      "date": "2026-12-07",
-      "titre": "Règlement (UE) 2026/2694 de la Commission du 7 décembre 2026 modifiant le règlement (UE) 2023/1803 en ce qui concerne la norme internationale d’information financière IFRS 19",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2694/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2694",
+      "celex": "32026R2666",
+      "date": "2026-12-08",
+      "titre": "Règlement d’exécution (UE) 2026/2666 de la Commission du 8 décembre 2026 modifiant les règlements d’exécution (UE) 2023/366 et (UE) 2024/3166 en ce qui concerne les conditions d’autorisation d’une préparation de Bacillus velezensis ATCC PTA-6737 en tant qu’additif pour l’alimentation des volailles (à l’exception des volailles destinées à la ponte ou à la reproduction), des oiseaux d’ornement et des espèces porcines (titulaire de l’autorisation: Kemin Europa N.V.)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2666/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2666",
       "nature": "reglement"
     },
     {
-      "celex": "32026R2724",
-      "date": "2026-12-04",
-      "titre": "Règlement d’exécution (UE) 2026/2724 de la Commission du 4 décembre 2026 relatif à l’octroi, pour l’année 2027, d’un accès illimité au marché de l’Union européenne, en franchise de droits, pour certaines marchandises originaires de Norvège résultant de la transformation de produits agricoles visés par le règlement (UE) no 510/2014 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2724/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2724",
+      "celex": "32026R2711",
+      "date": "2026-12-08",
+      "titre": "Règlement d’exécution (UE) 2026/2711 de la Commission du 8 décembre 2026 concernant l’autorisation de la L-arginine produite par Corynebacterium glutamicum CCTCC M 20232577 en tant qu’additif pour l’alimentation de toutes les espèces animales",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2711/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2711",
       "nature": "reglement"
     },
     {
-      "celex": "32026R2663",
-      "date": "2026-12-04",
-      "titre": "Règlement d’exécution (UE) 2026/2663 de la Commission du 4 décembre 2026 relatif aux végétaux, produits végétaux et autres objets pouvant circuler à l’intérieur de l’Union avec un passeport phytosanitaire qui leur est associé autrement qu’en leur étant physiquement apposé",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2663/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2663",
+      "celex": "32026R2677",
+      "date": "2026-12-08",
+      "titre": "Règlement (UE) 2026/2677 de la Commission du 8 décembre 2026 modifiant l’annexe III du règlement (CE) no 1925/2006 du Parlement européen et du Conseil en ce qui concerne les monacolines de la levure de riz rouge",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2677/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2677",
       "nature": "reglement"
     },
     {
-      "celex": "32026R2656",
-      "date": "2026-12-03",
-      "titre": "Règlement d’exécution (UE) 2026/2656 de la Commission du 3 décembre 2026 instituant un droit compensateur définitif et portant perception définitive du droit provisoire institué sur les importations de certains papiers thermosensibles légers originaires de la République populaire de Chine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2656/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2656",
+      "celex": "32026R2685",
+      "date": "2026-12-08",
+      "titre": "Règlement d’exécution (UE) 2026/2685 de la Commission du 8 décembre 2026 concernant l’autorisation de l’huile essentielle de feuilles de laurier tirée de Laurus nobilis L. en tant qu’additif pour l’alimentation de certaines espèces animales et son retrait du marché pour toutes les autres espèces animales",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2685/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2685",
       "nature": "reglement"
     },
     {
-      "celex": "32026R2657",
-      "date": "2026-12-03",
-      "titre": "Règlement d’exécution (UE) 2026/2657 de la Commission du 3 décembre 2026 procédant à des déductions sur les quotas de pêche disponibles pour certains stocks en 2026 en raison de la surpêche au cours des années précédentes",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2657/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2657",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2650",
-      "date": "2026-12-03",
-      "titre": "Règlement d’exécution (UE) 2026/2650 de la Commission du 3 décembre 2026 instituant un droit compensateur définitif sur les importations de pneumatiques neufs, en caoutchouc, des types utilisés pour les voitures de tourisme, les autobus ou les camions, ayant un indice de charge inférieur ou égal à 121 (les pneumatiques), originaires de la République populaire de Chine et modifiant le règlement d’exécution (UE) 2026/1540 instituant un droit antidumping définitif sur les importations de pneumatiques neufs, en caoutchouc, des types utilisés pour les voitures de tourisme, les autobus ou les camions, ayant un indice de charge inférieur ou égal à 121 (les pneumatiques), originaires de la République populaire de Chine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2650/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2650",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2641",
-      "date": "2026-12-01",
-      "titre": "Règlement d’exécution (UE) 2026/2641 de la Commission du 1er décembre 2026 concernant l’autorisation du monochlorhydrate de L-lysine produit par Corynebacterium glutamicum CGMCC 23982 en tant qu’additif pour l’alimentation de toutes les espèces animales",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2641/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2641",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2647",
-      "date": "2026-12-01",
-      "titre": "Règlement d’exécution (UE) 2026/2647 de la Commission du 1er décembre 2026 soumettant à enregistrement les importations d’alcool furfurylique originaire de la République populaire de Chine en vue de permettre la perception de droits antidumping sur les importations soumises à enregistrement",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2647/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2647",
+      "celex": "32026R2672",
+      "date": "2026-12-08",
+      "titre": "Règlement d’exécution (UE) 2026/2672 de la Commission du 8 décembre 2026 modifiant le règlement d’exécution (UE) 2022/1391 en vue d’apporter des modifications administratives à l’autorisation de l’Union pour la famille de produits biocides Lactic acid based products — CID Lines NV",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2672/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2672",
       "nature": "reglement"
     }
   ]
