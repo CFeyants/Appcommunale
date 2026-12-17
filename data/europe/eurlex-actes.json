@@ -13,9 +13,169 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-16T14:28:23.250Z",
+  "collecteLe": "2026-12-17T09:56:58.348Z",
   "depuis": "2026-01-01",
   "actes": [
+    {
+      "celex": "32026R2754",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2754 de la Commission du 16 décembre 2026 modifiant le règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne les substances cancérogènes, mutagènes sur les cellules germinales ou toxiques pour la reproduction faisant l’objet de restrictions",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2754/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2754",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2750",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2750 de la Commission du 16 décembre 2026 instituant un droit antidumping définitif et portant perception définitive du droit provisoire institué sur les importations de certains fils en aciers silicomanganeux originaires de la République populaire de Chine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2750/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2750",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2758",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2758 de la Commission du 16 décembre 2026 modifiant le règlement (UE) no 965/2012 en ce qui concerne le personnel chargé du contrôle opérationnel et les vols à temps de déroutement prolongé",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2758/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2758",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2795",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2795 de la Commission du 16 décembre 2026 renouvelant l’approbation de la substance active amidosulfuron conformément au règlement (CE) no 1107/2009 du Parlement européen et du Conseil et modifiant le règlement d’exécution (UE) no 540/2011 de la Commission",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2795/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2795",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2781",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2781 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) no 540/2011 en ce qui concerne la prolongation de la période d’approbation des substances actives azadirachtine, bupirimate, dithianon, fluoxastrobine, fosthiazate, hexythiazox, isoxabène, polysulfure de calcium, pendiméthaline, pirimiphos-méthyl, propamocarbe, prosulfocarbe, 5-nitroguaiacolate de sodium, o-nitrophénolate de sodium, p-nitrophénolate de sodium, fluorure de sulfuryle, tau-fluvalinate, tebufenozide, tebufenpyrad, triticonazole et zirame",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2781/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2781",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2787",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2787 de la Commission du 16 décembre 2026 concernant le renouvellement de l’autorisation d’une préparation de Lactiplantibacillus plantarum ATCC PTA-6139 et d’une préparation de Lacticaseibacillus paracasei ATCC PTA-6135 en tant qu’additifs pour l’alimentation de toutes les espèces animales et abrogeant les règlements d’exécution (UE) no 1065/2012 et (UE) no 96/2013",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2787/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2787",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2753",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2753 de la Commission du 16 décembre 2026 concernant le renouvellement de l’autorisation d’une préparation de Paracoccus carotinifaciens riche en caroténoïde rouge en tant qu’additif dans l’alimentation des saumons et des truites et abrogeant le règlement d’exécution (CE) no 721/2008",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2753/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2753",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2757",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2757 de la Commission du 16 décembre 2026 concernant l’autorisation du monochlorhydrate monohydraté de L-histidine produit par Escherichia coli CCTCC M 20241089 en tant qu’additif pour l’alimentation de toutes les espèces animales",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2757/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2757",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2751",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2751 de la Commission du 16 décembre 2026 portant modalités d’application du règlement (UE) 2019/1242 du Parlement européen et du Conseil en ce qui concerne la fixation des émissions de CO2 de référence pour la période de communication des rapports de l’année 2021 et de leurs valeurs ajustées",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2751/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2751",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2759",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2759 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2026/155 en ce qui concerne le nom du titulaire de l’autorisation de Saccharomyces cerevisiae NCYC R404 en tant qu’additif pour l’alimentation animale",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2759/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2759",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2778",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2778 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2023/364 en ce qui concerne des modifications administratives et des modifications mineures à apporter à l’autorisation de l’Union pour la famille de produits biocides dénommée IPA Family 1",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2778/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2778",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2782",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2782 de la Commission du 16 décembre 2026 concernant le renouvellement de l’autorisation du bislysinate de cuivre et d’une préparation de bislysinate de cuivre en tant qu’additifs destinés à l’alimentation de toutes les espèces animales, et abrogeant le règlement d’exécution (UE) no 1230/2014",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2782/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2782",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2761",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2761 de la Commission du 16 décembre 2026 modifiant l’annexe III du règlement (CE) no 1925/2006 du Parlement européen et du Conseil en ce qui concerne certaines espèces végétales contenant des dérivés hydroxyanthracéniques",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2761/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2761",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2764",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2764 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2021/1411 en ce qui concerne les conditions d’autorisation d’une préparation de Clostridium butyricum FERM BP-2789 en tant qu’additif pour l’alimentation des poulets d’engraissement, des poulettes élevées pour la ponte et des espèces mineures de volailles (à l’exception des oiseaux pondeurs) (titulaire de l’autorisation: Miyarisan Pharmaceutical Co. Ltd, représentée au sein de l’Union par Huvepharma N. V. Belgique)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2764/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2764",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2756",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2756 de la Commission du 16 décembre 2026 instituant un droit antidumping définitif sur les importations de certains produits laminés à chaud plats en aciers inoxydables, enroulés ou en feuilles, originaires d’Indonésie, de la République populaire de Chine et de Taïwan, tel qu’étendu aux importations de certains produits laminés à chaud plats en aciers inoxydables, enroulés ou en feuilles, expédiés de Turquie, qu’ils aient ou non été déclarés originaires de ce pays, à l’issue d’un réexamen au titre de l’expiration des mesures effectué conformément à l’article 11, paragraphe 2, du règlement (UE) 2016/1036 du Parlement européen et du Conseil",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2756/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2756",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2793",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2793 de la Commission du 16 décembre 2026 soumettant à enregistrement les importations de carburant d’aviation durable originaire de la République populaire de Chine et de Singapour en vue de permettre la perception de droits antidumping sur les importations soumises à enregistrement",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2793/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2793",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2755",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2755 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2015/2378 en ce qui concerne la liste des données statistiques à fournir par les États membres aux fins de l’évaluation de la directive 2011/16/UE du Conseil",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2755/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2755",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2802",
+      "date": "2026-12-16",
+      "titre": "Règlement délégué (UE) 2026/2802 de la Commission du 16 décembre 2026 modifiant le règlement délégué (UE) 2026/744 relatif à une mesure temporaire exceptionnelle de distillation de crise destinée à remédier aux perturbations du marché dans le secteur du vin français au cours de la campagne de commercialisation 2025/2026, en ce qui concerne le délai pour les paiements pouvant bénéficier d’une aide financière et le délai de notification",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2802/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2802",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2762",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2762 de la Commission du 16 décembre 2026 interdisant l’introduction dans l’Union de spécimens de certaines espèces de faune et de flore sauvages conformément au règlement (CE) no 338/97 du Conseil et abrogeant le règlement d’exécution (UE) 2025/6 de la Commission",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2762/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2762",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2749",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2749 de la Commission du 16 décembre 2026 autorisant la mise sur le marché de la L-alpha-glycérylphosphorylcholine (L-alpha-GPC) issue de phospholipides (lécithine) de soja en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2749/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2749",
+      "nature": "reglement"
+    },
     {
       "celex": "32026R2737",
       "date": "2026-12-15",
@@ -174,166 +334,6 @@
       "titre": "Règlement d’exécution (UE) 2026/2713 de la Commission du 11 décembre 2026 réinstituant un droit antidumping définitif sur les importations de certains alcools polyvinyliques originaires de la République populaire de Chine à la suite de l’arrêt rendu par la Cour de justice de l’Union européenne le 3 septembre 2026 dans l’affaire C-319/24 P",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2713/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2713",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2709",
-      "date": "2026-12-11",
-      "titre": "Règlement d’exécution (UE) 2026/2709 de la Commission du 11 décembre 2026 approuvant Trichoderma harzianum T78 en tant que substance active à faible risque conformément au règlement (CE) no 1107/2009 du Parlement européen et du Conseil, et modifiant le règlement d’exécution (UE) no 540/2011 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2709/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2709",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2712",
-      "date": "2026-12-11",
-      "titre": "Règlement d’exécution (UE) 2026/2712 de la Commission du 11 décembre 2026 modifiant le règlement d’exécution (UE) 2025/1203 en ce qui concerne une modification administrative de l’autorisation de l’Union pour la famille de produits biocides dénommée REPELLENT AGAINST FLEAS, TICKS, AND MOSQUITOES",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2712/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2712",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2714",
-      "date": "2026-12-11",
-      "titre": "Règlement d’exécution (UE) 2026/2714 de la Commission du 11 décembre 2026 modifiant le règlement d’exécution (UE) 2024/251 en ce qui concerne l’ajout de numéros d’accession des souches pour les préparations de Lactiplantibacillus plantarum CNCM I-3235, Pediococcus acidilactici CNCM I-3237, Pediococcus pentosaceus NCIMB 12455, Acidipropionibacterium acidipropionici CNCM I-4661 ainsi que Lentilactobacillus hilgardii CNCM I-4785 et Lentilactobacillus buchneri CNCM I-4323/NCIMB 40788 en tant qu’additifs pour l’alimentation de toutes les espèces animales",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2714/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2714",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2718",
-      "date": "2026-12-11",
-      "titre": "Règlement d’exécution (UE) 2026/2718 de la Commission du 11 décembre 2026 modifiant le règlement d’exécution (UE) 2022/1282 en ce qui concerne des modifications administratives de l’autorisation de l’Union pour la famille de produits biocides dénommée Knieler & Team Propanol Family",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2718/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2718",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2739",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2739 de la Commission du 10 décembre 2026 modifiant le règlement d’exécution (UE) 2024/2746 établissant les modalités d’application du règlement (CE) no 1217/2009 du Conseil portant création du réseau d’information sur la durabilité des exploitations agricoles et abrogeant le règlement d’exécution (UE) 2015/220 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2739/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2739",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2779",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2779 de la Commission du 10 décembre 2026 modifiant les annexes V, XIV et XV du règlement d’exécution (UE) 2021/404 en ce qui concerne les mentions relatives au Canada, au Japon, au Royaume-Uni et aux États-Unis dans les listes de pays tiers, de territoires ou de zones de pays tiers en provenance desquels l’entrée dans l’Union d’envois de volailles et de produits germinaux de volailles ainsi que de viandes fraîches de volailles, de gibier à plumes et de produits à base de viande de volaille est autorisée",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2779/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2779",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2706",
-      "date": "2026-12-10",
-      "titre": "Règlement (UE) 2026/2706 de la Commission du 10 décembre 2026 modifiant le règlement (UE) 2023/1803 en ce qui concerne la norme comptable internationale IAS 21, la norme internationale d’information financière IFRS 19 et la norme comptable internationale IAS 29",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2706/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2706",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2703",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2703 de la Commission du 10 décembre 2026 modifiant le règlement d’exécution (UE) 2023/2117 en ce qui concerne la diffusion d’informations et la liste des objets d’information destinés au répertoire",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2703/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2703",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2740",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2740 du Conseil du 10 décembre 2026 mettant en œuvre l’article 12, paragraphe 1, du règlement (UE) 2017/1770 concernant des mesures restrictives en raison de la situation au Mali",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2740/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2740",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2730",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2730 du Conseil du 10 décembre 2026 mettant en œuvre le règlement (CE) n° 1183/2005 concernant des mesures restrictives en raison de la situation en République démocratique du Congo",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2730/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2730",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2766",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2766 de la Commission du 10 décembre 2026 modifiant le règlement d’exécution (UE) 2025/1706 en ce qui concerne les facteurs d’utilisation pour les véhicules hybrides électriques rechargeables de l’extérieur",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2766/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2766",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2791",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2791 de la Commission du 10 décembre 2026 modifiant le règlement (CE) no 474/2006 en ce qui concerne la liste des transporteurs aériens qui font l’objet d’une interdiction d’exploitation ou de restrictions d’exploitation au sein de l’Union",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2791/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2791",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2790",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2790 de la Commission du 10 décembre 2026 interdisant les opérations de pêche de l’églefin dans les eaux norvégiennes des zones 1 et 2 aux navires de pêche battant pavillon d’un État membre de l’Union européenne ainsi que la pêche sans navire de ce stock dans ces zones",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2790/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2790",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2792",
-      "date": "2026-12-10",
-      "titre": "Règlement d’exécution (UE) 2026/2792 de la Commission du 10 décembre 2026 concernant l’enregistrement de l’indication géographique Гатачки как мак ия мшине/Gatački kajmak iz mješine (AOP) dans le registre de l’Union des indications géographiques conformément au règlement (UE) 2024/1143 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2792/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2792",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2776",
-      "date": "2026-12-08",
-      "titre": "Règlement (UE) 2026/2776 de la Banque centrale européenne du 8 décembre 2026 modifiant le règlement (UE) 2016/445 relatif à l’exercice des options et facultés prévues par le droit de l’Union (BCE/2016/4) (BCE/2026/33)",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2776/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2776",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2666",
-      "date": "2026-12-08",
-      "titre": "Règlement d’exécution (UE) 2026/2666 de la Commission du 8 décembre 2026 modifiant les règlements d’exécution (UE) 2023/366 et (UE) 2024/3166 en ce qui concerne les conditions d’autorisation d’une préparation de Bacillus velezensis ATCC PTA-6737 en tant qu’additif pour l’alimentation des volailles (à l’exception des volailles destinées à la ponte ou à la reproduction), des oiseaux d’ornement et des espèces porcines (titulaire de l’autorisation: Kemin Europa N.V.)",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2666/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2666",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2711",
-      "date": "2026-12-08",
-      "titre": "Règlement d’exécution (UE) 2026/2711 de la Commission du 8 décembre 2026 concernant l’autorisation de la L-arginine produite par Corynebacterium glutamicum CCTCC M 20232577 en tant qu’additif pour l’alimentation de toutes les espèces animales",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2711/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2711",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2677",
-      "date": "2026-12-08",
-      "titre": "Règlement (UE) 2026/2677 de la Commission du 8 décembre 2026 modifiant l’annexe III du règlement (CE) no 1925/2006 du Parlement européen et du Conseil en ce qui concerne les monacolines de la levure de riz rouge",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2677/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2677",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2685",
-      "date": "2026-12-08",
-      "titre": "Règlement d’exécution (UE) 2026/2685 de la Commission du 8 décembre 2026 concernant l’autorisation de l’huile essentielle de feuilles de laurier tirée de Laurus nobilis L. en tant qu’additif pour l’alimentation de certaines espèces animales et son retrait du marché pour toutes les autres espèces animales",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2685/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2685",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2672",
-      "date": "2026-12-08",
-      "titre": "Règlement d’exécution (UE) 2026/2672 de la Commission du 8 décembre 2026 modifiant le règlement d’exécution (UE) 2022/1391 en vue d’apporter des modifications administratives à l’autorisation de l’Union pour la famille de produits biocides Lactic acid based products — CID Lines NV",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2672/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2672",
       "nature": "reglement"
     }
   ]
