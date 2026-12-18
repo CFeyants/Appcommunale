@@ -13,9 +13,57 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-17T09:56:58.348Z",
+  "collecteLe": "2026-12-18T09:41:44.341Z",
   "depuis": "2026-01-01",
   "actes": [
+    {
+      "celex": "32026R2846",
+      "date": "2026-12-17",
+      "titre": "Règlement (UE) 2026/2846 du Conseil du 17 décembre 2026 modifiant le règlement (UE) n° 833/2014 concernant des mesures restrictives eu égard aux actions de la Russie déstabilisant la situation en Ukraine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2846/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2846",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2828",
+      "date": "2026-12-17",
+      "titre": "Règlement (UE) 2026/2828 du Conseil du 17 décembre 2026 modifiant le règlement (UE) n° 269/2014 concernant des mesures restrictives eu égard aux actions compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2828/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2828",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2843",
+      "date": "2026-12-17",
+      "titre": "Règlement d’exécution (UE) 2026/2843 du Conseil du 17 décembre 2026 mettant en œuvre l’article 8 bis, paragraphe 1, du règlement (CE) n° 765/2006 concernant des mesures restrictives en raison de la situation en Biélorussie et de l’implication de la Biélorussie dans l’agression russe contre l’Ukraine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2843/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2843",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2845",
+      "date": "2026-12-17",
+      "titre": "Règlement (UE) 2026/2845 du Conseil du 17 décembre 2026 modifiant le règlement (CE) n° 765/2006 concernant des mesures restrictives en raison de la situation en Biélorussie et de l’implication de la Biélorussie dans l’agression russe contre l’Ukraine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2845/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2845",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2829",
+      "date": "2026-12-17",
+      "titre": "Règlement d’exécution (UE) 2026/2829 du Conseil du 17 décembre 2026 mettant en œuvre le règlement (UE) n° 269/2014 concernant des mesures restrictives eu égard aux actions compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2829/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2829",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2809",
+      "date": "2026-12-17",
+      "titre": "Règlement d’exécution (UE) 2026/2809 de la Commission du 17 décembre 2026 modifiant le règlement d’exécution (UE) 2025/1330 instituant un droit antidumping définitif et portant perception définitive du droit provisoire institué sur les importations de lysine originaire de la République populaire de Chine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2809/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2809",
+      "nature": "reglement"
+    },
     {
       "celex": "32026R2754",
       "date": "2026-12-16",
@@ -177,11 +225,43 @@
       "nature": "reglement"
     },
     {
+      "celex": "32026R2820",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2820 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2019/2072 en ce qui concerne les mesures visant à empêcher l’introduction et la propagation sur le territoire de l’Union de Resseliella citrifrugis, de Chrysobothris femorata, de Chrysobothris mali, de Citripestis sagittiferella et des bégomovirus, modifiant le nom de Dendroctonus micans (Kugelann), et modifiant le règlement d’exécution (UE) 2022/1941 en ce qui concerne Resseliella citrifrugis",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2820/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2820",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2719",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2719 de la Commission du 16 décembre 2026 portant modalités d’application du règlement (UE) 2026/1395 du Parlement européen et du Conseil en ce qui concerne la suspension, pour les années 2027-2029, de certaines préférences tarifaires pour certains pays bénéficiaires du SPG",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2719/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2719",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2825",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2825 du Parlement européen et du Conseil du 16 décembre 2026 modifiant le règlement (UE) 2024/1787 concernant la réduction des émissions de méthane dans le secteur de l’énergie en ce qui concerne le report de certaines obligations (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2825/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2825",
+      "nature": "reglement"
+    },
+    {
       "celex": "32026R2737",
       "date": "2026-12-15",
       "titre": "Règlement d’exécution (UE) 2026/2737 de la Commission du 15 décembre 2026 établissant les modalités d’application de la directive 2008/98/CE du Parlement européen et du Conseil en ce qui concerne les critères permettant de déterminer à partir de quel moment les déchets plastiques cessent d’être des déchets",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2737/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2737",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2823",
+      "date": "2026-12-15",
+      "titre": "Règlement d’exécution (UE) 2026/2823 de la Commission du 15 décembre 2026 interdisant les opérations de pêche du flétan noir commun dans les eaux norvégiennes des zones 1 et 2 aux navires de pêche battant pavillon d’un État membre de l’Union européenne ainsi que la pêche sans navire de ce stock dans ces zones",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2823/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2823",
       "nature": "reglement"
     },
     {
@@ -254,86 +334,6 @@
       "titre": "Règlement d’exécution (UE) 2026/2721 de la Commission du 14 décembre 2026 modifiant le règlement d’exécution (UE) 2021/17 en ce qui concerne l’inclusion d’une modification relative à des changements apportés au dossier permanent de la technologie de plateforme vaccinale dans la liste des modifications qui ne requièrent pas d’évaluation",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2721/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2721",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2720",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2720 de la Commission du 14 décembre 2026 établissant une liste des produits biologiques et des produits en conversion à haut risque originaires de pays tiers ainsi que leurs taux de contrôle",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2720/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2720",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2760",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2760 de la Commission du 14 décembre 2026 concernant le renouvellement de l’autorisation d’une préparation de 6-phytase produite par Komagataella phaffii DSM 25375 en tant qu’additif pour l’alimentation des espèces de volailles, des oiseaux d’ornement, des porcelets sevrés, des porcs d’engraissement, des truies et des espèces porcines mineures (titulaire de l’autorisation: Kaesler Nutrition GmbH) et abrogeant le règlement d’exécution (UE) 2016/329",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2760/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2760",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2723",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2723 de la Commission du 14 décembre 2026 précisant les ensembles de données et les métadonnées à transmettre en vertu du règlement (UE) 2025/2458 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2723/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2723",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2722",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2722 de la Commission du 14 décembre 2026 concernant l’autorisation de l’huile essentielle de fenouil amer tirée de Foeniculum vulgare Mill. ssp. vulgare var. vulgare en tant qu’additif pour l’alimentation de toutes les espèces animales, l’autorisation de l’huile essentielle de fenouil doux tirée de Foeniculum vulgare Mill. ssp. vulgare var. dulce (Mill.) Batt. & Trab en tant qu’additif pour l’alimentation des chiens et des chats et le retrait du marché de l’huile essentielle de fenouil doux tirée de Foeniculum vulgare Mill. ssp. vulgare var. dulce (Mill.) Batt. & Trab en tant qu’additif pour l’alimentation de toutes les espèces animales autres que les chiens et les chats",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2722/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2722",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2784",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2784 du Conseil du 14 décembre 2026 mettant en œuvre le règlement (UE) n° 269/2014 concernant des mesures restrictives eu égard aux actions compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2784/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2784",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2796",
-      "date": "2026-12-14",
-      "titre": "Règlement (PESC) 2026/2796 du Conseil du 14 décembre 2026 concernant des mesures restrictives en vue de lutter contre les menaces graves que constituent certaines actions ou politiques organisées ayant leur origine à l’extérieur de l’Union européenne",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2796/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2796",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026L2727",
-      "date": "2026-12-14",
-      "titre": "Directive (UE) 2026/2727 du Conseil du 14 décembre 2026 modifiant la directive (UE) 2015/637 établissant les mesures de coordination et de coopération nécessaires pour faciliter la protection consulaire des citoyens de l’Union non représentés dans des pays tiers et la directive (UE) 2019/997 établissant un titre de voyage provisoire de l’Union européenne",
-      "urlEli": "http://data.europa.eu/eli/dir/2026/2727/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2727",
-      "nature": "directive"
-    },
-    {
-      "celex": "32026R2769",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2769 de la Commission du 14 décembre 2026 instituant un droit antidumping définitif sur les importations de certains alcools polyvinyliques originaires de la République populaire de Chine à l’issue d’un réexamen au titre de l’expiration des mesures conformément à l’article 11, paragraphe 2, du règlement (UE) 2016/1036 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2769/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2769",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2780",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2780 de la Commission du 14 décembre 2026 fixant les spécifications techniques et autres exigences applicables au système informatique décentralisé, telles qu’indiquées à l’article 25 du règlement (UE) 2024/3011 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2780/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2780",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2713",
-      "date": "2026-12-11",
-      "titre": "Règlement d’exécution (UE) 2026/2713 de la Commission du 11 décembre 2026 réinstituant un droit antidumping définitif sur les importations de certains alcools polyvinyliques originaires de la République populaire de Chine à la suite de l’arrêt rendu par la Cour de justice de l’Union européenne le 3 septembre 2026 dans l’affaire C-319/24 P",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2713/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2713",
       "nature": "reglement"
     }
   ]
