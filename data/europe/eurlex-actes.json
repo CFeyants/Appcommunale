@@ -13,9 +13,41 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-21T10:41:59.557Z",
+  "collecteLe": "2026-12-22T10:19:46.533Z",
   "depuis": "2026-01-01",
   "actes": [
+    {
+      "celex": "32026R2841",
+      "date": "2026-12-18",
+      "titre": "Règlement d’exécution (UE) 2026/2841 du Conseil du 18 décembre 2026 mettant en œuvre le règlement (UE) 2024/2642 concernant des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2841/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2841",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2836",
+      "date": "2026-12-18",
+      "titre": "Règlement d’exécution (UE) 2026/2836 du Conseil du 18 décembre 2026 mettant en œuvre le règlement (UE) 2024/287 concernant des mesures restrictives en raison de la situation au Guatemala",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2836/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2836",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2864",
+      "date": "2026-12-18",
+      "titre": "Règlement d’exécution (UE) 2026/2864 de la Commission du 18 décembre 2026 modifiant pour la 365e fois le règlement (CE) no 881/2002 du Conseil instituant certaines mesures restrictives spécifiques à l’encontre de certaines personnes et entités liées aux organisations EIIL (Daech) et Al-Qaida",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2864/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2864",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2861",
+      "date": "2026-12-18",
+      "titre": "Règlement d’exécution (UE) 2026/2861 de la Commission du 18 décembre 2026 modifiant les annexes V et XIV du règlement d’exécution (UE) 2021/404 en ce qui concerne les mentions relatives au Canada, aux États-Unis, au Japon et au Royaume-Uni dans les listes des pays tiers et territoires ou des zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’envois de volailles, de produits germinaux de volailles et de viandes fraîches de volailles et de gibier à plumes est autorisée",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2861/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2861",
+      "nature": "reglement"
+    },
     {
       "celex": "32026R2809",
       "date": "2026-12-17",
@@ -70,6 +102,14 @@
       "titre": "Règlement d’exécution (UE) 2026/2829 du Conseil du 17 décembre 2026 mettant en œuvre le règlement (UE) n° 269/2014 concernant des mesures restrictives eu égard aux actions compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2829/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2829",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2849",
+      "date": "2026-12-17",
+      "titre": "Règlement d’exécution (UE) 2026/2849 de la Commission du 17 décembre 2026 modifiant les annexes I et II du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2849/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2849",
       "nature": "reglement"
     },
     {
@@ -257,6 +297,14 @@
       "nature": "reglement"
     },
     {
+      "celex": "32026L2824",
+      "date": "2026-12-16",
+      "titre": "Directive (UE) 2026/2824 du Parlement européen et du Conseil du 16 décembre 2026 modifiant les directives 2014/65/UE et (UE) 2022/2557 en ce qui concerne l’extension aux petites entreprises à moyenne capitalisation de certaines mesures d’atténuation disponibles pour les petites et moyennes entreprises à des fins de simplification (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/dir/2026/2824/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2824",
+      "nature": "directive"
+    },
+    {
       "celex": "32026R2737",
       "date": "2026-12-15",
       "titre": "Règlement d’exécution (UE) 2026/2737 de la Commission du 15 décembre 2026 établissant les modalités d’application de la directive 2008/98/CE du Parlement européen et du Conseil en ce qui concerne les critères permettant de déterminer à partir de quel moment les déchets plastiques cessent d’être des déchets",
@@ -286,54 +334,6 @@
       "titre": "Règlement d’exécution (UE) 2026/2769 de la Commission du 14 décembre 2026 instituant un droit antidumping définitif sur les importations de certains alcools polyvinyliques originaires de la République populaire de Chine à l’issue d’un réexamen au titre de l’expiration des mesures conformément à l’article 11, paragraphe 2, du règlement (UE) 2016/1036 du Parlement européen et du Conseil",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2769/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2769",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2780",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2780 de la Commission du 14 décembre 2026 fixant les spécifications techniques et autres exigences applicables au système informatique décentralisé, telles qu’indiquées à l’article 25 du règlement (UE) 2024/3011 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2780/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2780",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2748",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2748 du Conseil du 14 décembre 2026 mettant en œuvre le règlement (UE) 2019/796 concernant des mesures restrictives contre les cyberattaques qui menacent l’Union ou ses États membres",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2748/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2748",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2765",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2765 du Conseil du 14 décembre 2026 mettant en œuvre le règlement (UE) 2024/2642 concernant des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2765/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2765",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2807",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2807 de la Commission du 14 décembre 2026 modifiant le règlement (UE) 2016/44 du Conseil concernant des mesures restrictives en raison de la situation en Libye",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2807/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2807",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2732",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2732 de la Commission du 14 décembre 2026 autorisant la mise sur le marché du bêta-nicotinamide mononucléotide (β-NMN) en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2732/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2732",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2715",
-      "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2715 de la Commission du 14 décembre 2026 autorisant la mise sur le marché du mélange nonapeptide-pentapeptide en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2715/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2715",
       "nature": "reglement"
     }
   ]
