@@ -13,7 +13,7 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-22T10:19:46.533Z",
+  "collecteLe": "2026-12-23T10:10:46.861Z",
   "depuis": "2026-01-01",
   "actes": [
     {
@@ -22,6 +22,14 @@
       "titre": "Règlement d’exécution (UE) 2026/2841 du Conseil du 18 décembre 2026 mettant en œuvre le règlement (UE) 2024/2642 concernant des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2841/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2841",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2839",
+      "date": "2026-12-18",
+      "titre": "Règlement d’exécution (PESC) 2026/2839 du Conseil du 18 décembre 2026 mettant en œuvre le règlement (CE) no 1183/2005 concernant des mesures restrictives en raison de la situation en République démocratique du Congo",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2839/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2839",
       "nature": "reglement"
     },
     {
@@ -305,14 +313,6 @@
       "nature": "directive"
     },
     {
-      "celex": "32026R2737",
-      "date": "2026-12-15",
-      "titre": "Règlement d’exécution (UE) 2026/2737 de la Commission du 15 décembre 2026 établissant les modalités d’application de la directive 2008/98/CE du Parlement européen et du Conseil en ce qui concerne les critères permettant de déterminer à partir de quel moment les déchets plastiques cessent d’être des déchets",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2737/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2737",
-      "nature": "reglement"
-    },
-    {
       "celex": "32026R2823",
       "date": "2026-12-15",
       "titre": "Règlement d’exécution (UE) 2026/2823 de la Commission du 15 décembre 2026 interdisant les opérations de pêche du flétan noir commun dans les eaux norvégiennes des zones 1 et 2 aux navires de pêche battant pavillon d’un État membre de l’Union européenne ainsi que la pêche sans navire de ce stock dans ces zones",
@@ -321,19 +321,19 @@
       "nature": "reglement"
     },
     {
-      "celex": "32026L2727",
-      "date": "2026-12-14",
-      "titre": "Directive (UE) 2026/2727 du Conseil du 14 décembre 2026 modifiant la directive (UE) 2015/637 établissant les mesures de coordination et de coopération nécessaires pour faciliter la protection consulaire des citoyens de l’Union non représentés dans des pays tiers et la directive (UE) 2019/997 établissant un titre de voyage provisoire de l’Union européenne",
-      "urlEli": "http://data.europa.eu/eli/dir/2026/2727/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2727",
-      "nature": "directive"
+      "celex": "32026R2737",
+      "date": "2026-12-15",
+      "titre": "Règlement d’exécution (UE) 2026/2737 de la Commission du 15 décembre 2026 établissant les modalités d’application de la directive 2008/98/CE du Parlement européen et du Conseil en ce qui concerne les critères permettant de déterminer à partir de quel moment les déchets plastiques cessent d’être des déchets",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2737/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2737",
+      "nature": "reglement"
     },
     {
-      "celex": "32026R2769",
+      "celex": "32026R2748",
       "date": "2026-12-14",
-      "titre": "Règlement d’exécution (UE) 2026/2769 de la Commission du 14 décembre 2026 instituant un droit antidumping définitif sur les importations de certains alcools polyvinyliques originaires de la République populaire de Chine à l’issue d’un réexamen au titre de l’expiration des mesures conformément à l’article 11, paragraphe 2, du règlement (UE) 2016/1036 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2769/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2769",
+      "titre": "Règlement d’exécution (UE) 2026/2748 du Conseil du 14 décembre 2026 mettant en œuvre le règlement (UE) 2019/796 concernant des mesures restrictives contre les cyberattaques qui menacent l’Union ou ses États membres",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2748/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2748",
       "nature": "reglement"
     }
   ]
