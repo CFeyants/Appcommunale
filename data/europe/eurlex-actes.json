@@ -13,7 +13,7 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-24T10:28:48.608Z",
+  "collecteLe": "2026-12-25T10:40:11.531Z",
   "depuis": "2026-01-01",
   "actes": [
     {
@@ -30,6 +30,14 @@
       "titre": "Règlement d’exécution (UE) 2026/2804 de la Commission du 21 décembre 2026 modifiant le règlement d’exécution (UE) 2020/1988 de la Commission en ce qui concerne la création et la gestion de certains contingents tarifaires à la suite de l’accord de partenariat économique global entre l’Union européenne et l’Indonésie",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2804/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2804",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2859",
+      "date": "2026-12-18",
+      "titre": "Règlement (UE) 2026/2859 du Parlement européen et du Conseil du 18 décembre 2026 suspendant l’application des règles relatives à la désignation d’un mandataire pour le régime de responsabilité élargie des producteurs en ce qui concerne les emballages et les déchets d’emballage au titre du règlement (UE) 2025/40 (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2859/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2859",
       "nature": "reglement"
     },
     {
@@ -70,14 +78,6 @@
       "titre": "Règlement d’exécution (UE) 2026/2861 de la Commission du 18 décembre 2026 modifiant les annexes V et XIV du règlement d’exécution (UE) 2021/404 en ce qui concerne les mentions relatives au Canada, aux États-Unis, au Japon et au Royaume-Uni dans les listes des pays tiers et territoires ou des zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’envois de volailles, de produits germinaux de volailles et de viandes fraîches de volailles et de gibier à plumes est autorisée",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2861/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2861",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2859",
-      "date": "2026-12-18",
-      "titre": "Règlement (UE) 2026/2859 du Parlement européen et du Conseil du 18 décembre 2026 suspendant l’application des règles relatives à la désignation d’un mandataire pour le régime de responsabilité élargie des producteurs en ce qui concerne les emballages et les déchets d’emballage au titre du règlement (UE) 2025/40 (Texte présentant de l'intérêt pour l'EEE)",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2859/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2859",
       "nature": "reglement"
     },
     {
