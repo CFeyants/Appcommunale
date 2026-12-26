@@ -13,89 +13,9 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-25T10:40:11.531Z",
+  "collecteLe": "2026-12-26T10:06:29.633Z",
   "depuis": "2026-01-01",
   "actes": [
-    {
-      "celex": "32026R2870",
-      "date": "2026-12-22",
-      "titre": "Règlement d’exécution (UE) 2026/2870 de la Commission du 22 décembre 2026 modifiant l’annexe I du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2870/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2870",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2804",
-      "date": "2026-12-21",
-      "titre": "Règlement d’exécution (UE) 2026/2804 de la Commission du 21 décembre 2026 modifiant le règlement d’exécution (UE) 2020/1988 de la Commission en ce qui concerne la création et la gestion de certains contingents tarifaires à la suite de l’accord de partenariat économique global entre l’Union européenne et l’Indonésie",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2804/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2804",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2859",
-      "date": "2026-12-18",
-      "titre": "Règlement (UE) 2026/2859 du Parlement européen et du Conseil du 18 décembre 2026 suspendant l’application des règles relatives à la désignation d’un mandataire pour le régime de responsabilité élargie des producteurs en ce qui concerne les emballages et les déchets d’emballage au titre du règlement (UE) 2025/40 (Texte présentant de l'intérêt pour l'EEE)",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2859/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2859",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2841",
-      "date": "2026-12-18",
-      "titre": "Règlement d’exécution (UE) 2026/2841 du Conseil du 18 décembre 2026 mettant en œuvre le règlement (UE) 2024/2642 concernant des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2841/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2841",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2839",
-      "date": "2026-12-18",
-      "titre": "Règlement d’exécution (PESC) 2026/2839 du Conseil du 18 décembre 2026 mettant en œuvre le règlement (CE) no 1183/2005 concernant des mesures restrictives en raison de la situation en République démocratique du Congo",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2839/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2839",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2836",
-      "date": "2026-12-18",
-      "titre": "Règlement d’exécution (UE) 2026/2836 du Conseil du 18 décembre 2026 mettant en œuvre le règlement (UE) 2024/287 concernant des mesures restrictives en raison de la situation au Guatemala",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2836/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2836",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2864",
-      "date": "2026-12-18",
-      "titre": "Règlement d’exécution (UE) 2026/2864 de la Commission du 18 décembre 2026 modifiant pour la 365e fois le règlement (CE) no 881/2002 du Conseil instituant certaines mesures restrictives spécifiques à l’encontre de certaines personnes et entités liées aux organisations EIIL (Daech) et Al-Qaida",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2864/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2864",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2861",
-      "date": "2026-12-18",
-      "titre": "Règlement d’exécution (UE) 2026/2861 de la Commission du 18 décembre 2026 modifiant les annexes V et XIV du règlement d’exécution (UE) 2021/404 en ce qui concerne les mentions relatives au Canada, aux États-Unis, au Japon et au Royaume-Uni dans les listes des pays tiers et territoires ou des zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’envois de volailles, de produits germinaux de volailles et de viandes fraîches de volailles et de gibier à plumes est autorisée",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2861/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2861",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2809",
-      "date": "2026-12-17",
-      "titre": "Règlement d’exécution (UE) 2026/2809 de la Commission du 17 décembre 2026 modifiant le règlement d’exécution (UE) 2025/1330 instituant un droit antidumping définitif et portant perception définitive du droit provisoire institué sur les importations de lysine originaire de la République populaire de Chine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2809/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2809",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2819",
-      "date": "2026-12-17",
-      "titre": "Règlement d’exécution (UE) 2026/2819 de la Commission du 17 décembre 2026 relatif à la répartition des contingents tarifaires ouverts au titre du règlement (UE) 2026/1384 du Parlement européen et du Conseil visant à remédier aux effets commerciaux négatifs des surcapacités mondiales sur le marché de l’acier de l’Union et modifiant le règlement (UE) 2020/2170, modifiant le règlement (UE) 2026/1930 de la Commission et abrogeant le règlement d’exécution (UE) 2026/1457 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2819/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2819",
-      "nature": "reglement"
-    },
     {
       "celex": "32026R2846",
       "date": "2026-12-17",
@@ -137,43 +57,19 @@
       "nature": "reglement"
     },
     {
-      "celex": "32026R2849",
+      "celex": "32026R2809",
       "date": "2026-12-17",
-      "titre": "Règlement d’exécution (UE) 2026/2849 de la Commission du 17 décembre 2026 modifiant les annexes I et II du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2849/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2849",
+      "titre": "Règlement d’exécution (UE) 2026/2809 de la Commission du 17 décembre 2026 modifiant le règlement d’exécution (UE) 2025/1330 instituant un droit antidumping définitif et portant perception définitive du droit provisoire institué sur les importations de lysine originaire de la République populaire de Chine",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2809/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2809",
       "nature": "reglement"
     },
     {
-      "celex": "32026R2820",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2820 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2019/2072 en ce qui concerne les mesures visant à empêcher l’introduction et la propagation sur le territoire de l’Union de Resseliella citrifrugis, de Chrysobothris femorata, de Chrysobothris mali, de Citripestis sagittiferella et des bégomovirus, modifiant le nom de Dendroctonus micans (Kugelann), et modifiant le règlement d’exécution (UE) 2022/1941 en ce qui concerne Resseliella citrifrugis",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2820/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2820",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2719",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2719 de la Commission du 16 décembre 2026 portant modalités d’application du règlement (UE) 2026/1395 du Parlement européen et du Conseil en ce qui concerne la suspension, pour les années 2027-2029, de certaines préférences tarifaires pour certains pays bénéficiaires du SPG",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2719/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2719",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2825",
-      "date": "2026-12-16",
-      "titre": "Règlement (UE) 2026/2825 du Parlement européen et du Conseil du 16 décembre 2026 modifiant le règlement (UE) 2024/1787 concernant la réduction des émissions de méthane dans le secteur de l’énergie en ce qui concerne le report de certaines obligations (Texte présentant de l'intérêt pour l'EEE)",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2825/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2825",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2817",
-      "date": "2026-12-16",
-      "titre": "Règlement (UE) 2026/2817 du Parlement européen et du Conseil du 16 décembre 2026 modifiant le règlement (UE) 2019/1753 en ce qui concerne les modifications du règlement d’exécution commun à l’arrangement de Lisbonne concernant la protection des appellations d’origine et leur enregistrement international et à l’acte de Genève de l’arrangement de Lisbonne sur les appellations d’origine et les indications géographiques",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2817/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2817",
+      "celex": "32026R2819",
+      "date": "2026-12-17",
+      "titre": "Règlement d’exécution (UE) 2026/2819 de la Commission du 17 décembre 2026 relatif à la répartition des contingents tarifaires ouverts au titre du règlement (UE) 2026/1384 du Parlement européen et du Conseil visant à remédier aux effets commerciaux négatifs des surcapacités mondiales sur le marché de l’acier de l’Union et modifiant le règlement (UE) 2020/2170, modifiant le règlement (UE) 2026/1930 de la Commission et abrogeant le règlement d’exécution (UE) 2026/1457 de la Commission",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2819/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2819",
       "nature": "reglement"
     },
     {
@@ -334,6 +230,110 @@
       "titre": "Règlement d’exécution (UE) 2026/2749 de la Commission du 16 décembre 2026 autorisant la mise sur le marché de la L-alpha-glycérylphosphorylcholine (L-alpha-GPC) issue de phospholipides (lécithine) de soja en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2749/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2749",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2820",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2820 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2019/2072 en ce qui concerne les mesures visant à empêcher l’introduction et la propagation sur le territoire de l’Union de Resseliella citrifrugis, de Chrysobothris femorata, de Chrysobothris mali, de Citripestis sagittiferella et des bégomovirus, modifiant le nom de Dendroctonus micans (Kugelann), et modifiant le règlement d’exécution (UE) 2022/1941 en ce qui concerne Resseliella citrifrugis",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2820/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2820",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2719",
+      "date": "2026-12-16",
+      "titre": "Règlement d’exécution (UE) 2026/2719 de la Commission du 16 décembre 2026 portant modalités d’application du règlement (UE) 2026/1395 du Parlement européen et du Conseil en ce qui concerne la suspension, pour les années 2027-2029, de certaines préférences tarifaires pour certains pays bénéficiaires du SPG",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2719/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2719",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2825",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2825 du Parlement européen et du Conseil du 16 décembre 2026 modifiant le règlement (UE) 2024/1787 concernant la réduction des émissions de méthane dans le secteur de l’énergie en ce qui concerne le report de certaines obligations (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2825/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2825",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2737",
+      "date": "2026-12-15",
+      "titre": "Règlement d’exécution (UE) 2026/2737 de la Commission du 15 décembre 2026 établissant les modalités d’application de la directive 2008/98/CE du Parlement européen et du Conseil en ce qui concerne les critères permettant de déterminer à partir de quel moment les déchets plastiques cessent d’être des déchets",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2737/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2737",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2823",
+      "date": "2026-12-15",
+      "titre": "Règlement d’exécution (UE) 2026/2823 de la Commission du 15 décembre 2026 interdisant les opérations de pêche du flétan noir commun dans les eaux norvégiennes des zones 1 et 2 aux navires de pêche battant pavillon d’un État membre de l’Union européenne ainsi que la pêche sans navire de ce stock dans ces zones",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2823/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2823",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2748",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2748 du Conseil du 14 décembre 2026 mettant en œuvre le règlement (UE) 2019/796 concernant des mesures restrictives contre les cyberattaques qui menacent l’Union ou ses États membres",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2748/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2748",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2765",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2765 du Conseil du 14 décembre 2026 mettant en œuvre le règlement (UE) 2024/2642 concernant des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2765/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2765",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2807",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2807 de la Commission du 14 décembre 2026 modifiant le règlement (UE) 2016/44 du Conseil concernant des mesures restrictives en raison de la situation en Libye",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2807/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2807",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2732",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2732 de la Commission du 14 décembre 2026 autorisant la mise sur le marché du bêta-nicotinamide mononucléotide (β-NMN) en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2732/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2732",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2715",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2715 de la Commission du 14 décembre 2026 autorisant la mise sur le marché du mélange nonapeptide-pentapeptide en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2715/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2715",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2726",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2726 de la Commission du 14 décembre 2026 portant autorisation de mise sur le marché du sel de sodium de 6′-sialyllactose produit au moyen d’une souche dérivée d’Escherichia coli K-12 MG1655 (ATCC 700926) en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2726/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2726",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2763",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2763 de la Commission du 14 décembre 2026 modifiant le règlement d’exécution (UE) 2019/627 en ce qui concerne l’utilisation de technologies informatiques aux fins des inspections ante mortem et post mortem ainsi qu’en ce qui concerne la dérogation aux délais de l’inspection post mortem dans les abattoirs et établissements de traitement du gibier de faible capacité",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2763/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2763",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2733",
+      "date": "2026-12-14",
+      "titre": "Règlement d’exécution (UE) 2026/2733 de la Commission du 14 décembre 2026 modifiant le règlement d’exécution (UE) 2025/901 en ce qui concerne le report de l’abrogation du règlement (CE) no 1950/2006",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2733/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2733",
       "nature": "reglement"
     }
   ]
