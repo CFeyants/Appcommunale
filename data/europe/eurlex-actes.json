@@ -13,7 +13,7 @@
       "Les requêtes SPARQL longues dépassent régulièrement le délai d’attente du point d’accès public."
     ]
   },
-  "collecteLe": "2026-12-28T11:38:13.965Z",
+  "collecteLe": "2026-12-29T11:06:06.591Z",
   "depuis": "2026-01-01",
   "actes": [
     {
@@ -22,6 +22,14 @@
       "titre": "Règlement d’exécution (UE) 2026/2870 de la Commission du 22 décembre 2026 modifiant l’annexe I du règlement d’exécution (UE) 2023/594 établissant des mesures spéciales de lutte contre la peste porcine africaine",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2870/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2870",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2865",
+      "date": "2026-12-21",
+      "titre": "Règlement d’exécution (UE) 2026/2865 de la Commission du 21 décembre 2026 modifiant le règlement d’exécution (UE) 2025/2621 en ce qui concerne certaines valeurs par défaut",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2865/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2865",
       "nature": "reglement"
     },
     {
@@ -143,6 +151,54 @@
       "urlEli": "http://data.europa.eu/eli/reg/2026/2849/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2849",
       "nature": "reglement"
+    },
+    {
+      "celex": "32026R2835",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2835 du Parlement européen et du Conseil du 16 décembre 2026 modifiant les règlements (UE) 2016/679, (UE) 2016/1036, (UE) 2016/1037, (UE) 2017/1129, (UE) 2023/1542 et (UE) 2024/573 en ce qui concerne l’extension aux petites entreprises à moyenne capitalisation de certaines mesures d’atténuation disponibles pour les petites et moyennes entreprises, ainsi que de nouvelles mesures de simplification (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2835/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2835",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2773",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2773 du Parlement européen et du Conseil du 16 décembre 2026 concernant l’Agence européenne des produits chimiques et modifiant les règlements (CE) n° 1907/2006, (UE) n° 528/2012, (UE) n° 649/2012 et (UE) 2019/1021 (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2773/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2773",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2810",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2810 du Parlement européen et du Conseil du 16 décembre 2026 modifiant les règlements (UE) 2016/424, (UE) 2016/425, (UE) 2016/426, (UE) 2023/1230, (UE) 2023/1542 et (UE) 2024/1781 en ce qui concerne la numérisation et les spécifications communes (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2810/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2810",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2830",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2830 du Parlement européen et du Conseil du 16 décembre 2026 établissant un cadre visant à renforcer la sécurité de l’approvisionnement en médicaments critiques et leur disponibilité, ainsi que la disponibilité et l’accessibilité des médicaments d’intérêt commun, et modifiant le règlement (UE) 2024/795 (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2830/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2830",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026R2818",
+      "date": "2026-12-16",
+      "titre": "Règlement (UE) 2026/2818 du Parlement européen et du Conseil du 16 décembre 2026 modifiant le règlement (UE) 2018/848 en ce qui concerne certaines règles de production, d’étiquetage et de certification ainsi que certaines règles relatives aux échanges commerciaux avec les pays tiers (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/reg/2026/2818/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2818",
+      "nature": "reglement"
+    },
+    {
+      "celex": "32026L2867",
+      "date": "2026-12-16",
+      "titre": "Directive (UE) 2026/2867 du Parlement européen et du Conseil du 16 décembre 2026 modifiant les directives 2000/14/CE, 2011/65/UE, 2013/53/UE, 2014/29/UE, 2014/30/UE, 2014/31/UE, 2014/32/UE, 2014/33/UE, 2014/34/UE, 2014/35/UE, 2014/53/UE, 2014/68/UE et 2014/90/UE en ce qui concerne la numérisation et les spécifications communes (Texte présentant de l'intérêt pour l'EEE)",
+      "urlEli": "http://data.europa.eu/eli/dir/2026/2867/oj",
+      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2867",
+      "nature": "directive"
     },
     {
       "celex": "32026R2820",
@@ -278,62 +334,6 @@
       "titre": "Règlement (UE) 2026/2761 de la Commission du 16 décembre 2026 modifiant l’annexe III du règlement (CE) no 1925/2006 du Parlement européen et du Conseil en ce qui concerne certaines espèces végétales contenant des dérivés hydroxyanthracéniques",
       "urlEli": "http://data.europa.eu/eli/reg/2026/2761/oj",
       "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2761",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2764",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2764 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2021/1411 en ce qui concerne les conditions d’autorisation d’une préparation de Clostridium butyricum FERM BP-2789 en tant qu’additif pour l’alimentation des poulets d’engraissement, des poulettes élevées pour la ponte et des espèces mineures de volailles (à l’exception des oiseaux pondeurs) (titulaire de l’autorisation: Miyarisan Pharmaceutical Co. Ltd, représentée au sein de l’Union par Huvepharma N. V. Belgique)",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2764/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2764",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2756",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2756 de la Commission du 16 décembre 2026 instituant un droit antidumping définitif sur les importations de certains produits laminés à chaud plats en aciers inoxydables, enroulés ou en feuilles, originaires d’Indonésie, de la République populaire de Chine et de Taïwan, tel qu’étendu aux importations de certains produits laminés à chaud plats en aciers inoxydables, enroulés ou en feuilles, expédiés de Turquie, qu’ils aient ou non été déclarés originaires de ce pays, à l’issue d’un réexamen au titre de l’expiration des mesures effectué conformément à l’article 11, paragraphe 2, du règlement (UE) 2016/1036 du Parlement européen et du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2756/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2756",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2793",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2793 de la Commission du 16 décembre 2026 soumettant à enregistrement les importations de carburant d’aviation durable originaire de la République populaire de Chine et de Singapour en vue de permettre la perception de droits antidumping sur les importations soumises à enregistrement",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2793/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2793",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2755",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2755 de la Commission du 16 décembre 2026 modifiant le règlement d’exécution (UE) 2015/2378 en ce qui concerne la liste des données statistiques à fournir par les États membres aux fins de l’évaluation de la directive 2011/16/UE du Conseil",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2755/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2755",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2802",
-      "date": "2026-12-16",
-      "titre": "Règlement délégué (UE) 2026/2802 de la Commission du 16 décembre 2026 modifiant le règlement délégué (UE) 2026/744 relatif à une mesure temporaire exceptionnelle de distillation de crise destinée à remédier aux perturbations du marché dans le secteur du vin français au cours de la campagne de commercialisation 2025/2026, en ce qui concerne le délai pour les paiements pouvant bénéficier d’une aide financière et le délai de notification",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2802/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2802",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2762",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2762 de la Commission du 16 décembre 2026 interdisant l’introduction dans l’Union de spécimens de certaines espèces de faune et de flore sauvages conformément au règlement (CE) no 338/97 du Conseil et abrogeant le règlement d’exécution (UE) 2025/6 de la Commission",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2762/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2762",
-      "nature": "reglement"
-    },
-    {
-      "celex": "32026R2749",
-      "date": "2026-12-16",
-      "titre": "Règlement d’exécution (UE) 2026/2749 de la Commission du 16 décembre 2026 autorisant la mise sur le marché de la L-alpha-glycérylphosphorylcholine (L-alpha-GPC) issue de phospholipides (lécithine) de soja en tant que nouvel aliment et modifiant le règlement d’exécution (UE) 2017/2470",
-      "urlEli": "http://data.europa.eu/eli/reg/2026/2749/oj",
-      "urlEurLex": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2749",
       "nature": "reglement"
     }
   ]
