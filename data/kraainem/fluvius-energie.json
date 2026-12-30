@@ -13,7 +13,7 @@
       "Aucune ventilation par ménage : la donnée est agrégée à la commune."
     ]
   },
-  "collecteLe": "2026-12-29T11:05:33.911Z",
+  "collecteLe": "2026-12-30T10:49:20.440Z",
   "commune": "KRAAINEM",
   "fenetre": {
     "du": "2025-10",
@@ -148,14 +148,14 @@
     },
     {
       "mois": "2023-03",
-      "secteur": "Gas",
-      "prelevementKwh": 611382.8,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 54140.63,
       "injectionKwh": null
     },
     {
       "mois": "2023-03",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 54140.63,
+      "secteur": "Gas",
+      "prelevementKwh": 611382.8,
       "injectionKwh": null
     },
     {
@@ -202,14 +202,14 @@
     },
     {
       "mois": "2023-04",
-      "secteur": "Gas",
-      "prelevementKwh": 414297.22,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 31072.26,
       "injectionKwh": null
     },
     {
       "mois": "2023-04",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 31072.26,
+      "secteur": "Gas",
+      "prelevementKwh": 414297.22,
       "injectionKwh": null
     },
     {
@@ -904,14 +904,14 @@
     },
     {
       "mois": "2024-05",
-      "secteur": "Gas",
-      "prelevementKwh": 147932.53,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 52278.68,
       "injectionKwh": null
     },
     {
       "mois": "2024-05",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 52278.68,
+      "secteur": "Gas",
+      "prelevementKwh": 147932.53,
       "injectionKwh": null
     },
     {
@@ -940,14 +940,14 @@
     },
     {
       "mois": "2024-06",
-      "secteur": "Gas",
-      "prelevementKwh": 109424.17,
+      "secteur": "Elektriciteit",
+      "prelevementKwh": 49360.35,
       "injectionKwh": null
     },
     {
       "mois": "2024-06",
-      "secteur": "Elektriciteit",
-      "prelevementKwh": 49360.35,
+      "secteur": "Gas",
+      "prelevementKwh": 109424.17,
       "injectionKwh": null
     },
     {
@@ -2411,14 +2411,14 @@
     {
       "mois": "2026-09",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 32350.56,
-      "injectionKwh": null
+      "prelevementKwh": 60528.63,
+      "injectionKwh": 22.49
     },
     {
       "mois": "2026-09",
       "secteur": "Elektriciteit",
-      "prelevementKwh": 60528.63,
-      "injectionKwh": 22.49
+      "prelevementKwh": 32350.56,
+      "injectionKwh": null
     },
     {
       "mois": "2026-09",
